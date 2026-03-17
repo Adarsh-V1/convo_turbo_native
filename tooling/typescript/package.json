@@ -1,0 +1,7 @@
+{
+  "name": "@qatta/tsconfig",
+  "private": true,
+  "files": [
+    "*.json"
+  ]
+}
